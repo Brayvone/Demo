@@ -1,0 +1,19 @@
+#profile{
+    border:1px solid black;
+    width: 60%;
+    margin:auto;
+padding: 2%;
+}
+#intro{
+    background-color:navy;
+    color: white;
+    text-align: center;
+
+}
+button{
+    color: white;
+    background-color: orange;
+    padding: 1%;
+    border: none;
+    border-radius: 10%;
+}
